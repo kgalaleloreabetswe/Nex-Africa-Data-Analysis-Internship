@@ -26,9 +26,8 @@ The analysis was performed using Microsoft Excel, focusing on customer cohort an
 
 | **File** | **Description** |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| `Sample-Superstore` | Original Superstore dataset used for customer, discount, and profitability analysis |
 | `Analysis` | Excel workbook containing the cohort, discount, and product profitability analysis |
-| `Business_Analysis_Report` | Report documenting the analysis, findings, key business insights, and recommendations |
+| `COHORT ANALYSIS & ADVANCED BUSINESS ANALYSIS` | Report documenting the analysis, findings, key business insights, and recommendations |
 
 ## Analysis Performed
 
